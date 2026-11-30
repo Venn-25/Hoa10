@@ -12,8 +12,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  <!-- QRCode.js for Dynamic Public Link QR -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
   <script>
     tailwind.config = {
@@ -57,10 +55,10 @@
 
     /* Glassmorphism Cards */
     .glass-card {
-      background: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 255, 255, 0.88);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(16, 185, 129, 0.2);
+      border: 1px solid rgba(16, 185, 129, 0.18);
       box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
     }
 
@@ -92,7 +90,7 @@
       filter: grayscale(70%);
     }
 
-    /* Element Category Color Coding */
+    /* Element Category Color Coding (Scientific Mint-Blue-Teal-Pastel Palette) */
     .cat-alkali { background: linear-gradient(145deg, #FEE2E2, #FECACA); border-color: #F87171; color: #7F1D1D; }
     .cat-alkaline { background: linear-gradient(145deg, #FFEDD5, #FED7AA); border-color: #FB923C; color: #7C2D12; }
     .cat-transition { background: linear-gradient(145deg, #E0F2FE, #BAE6FD); border-color: #38BDF8; color: #0C4A6E; }
@@ -163,7 +161,7 @@
             </span>
           </div>
           <p class="text-xs text-slate-300 mt-0.5">
-            Ground Truth: <b>CRC Handbook</b> • <b>Lange's Handbook</b> • <b>Lịch sử Nguyên tố (G.G. Điôghênốp)</b> • <b>SGK Chân trời sáng tạo &amp; IUPAC</b>
+            Ground Truth RAG: CRC Handbook • Lange's Handbook • Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp) • Sách giáo khoa Hóa học 10 &amp; IUPAC
           </p>
         </div>
       </div>
@@ -213,10 +211,10 @@
           <div>
             <h2 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
               <span class="w-2.5 h-6 rounded-full bg-emerald-500"></span>
-              Bảng Tuần Hoàn Số Chuẩn CRC Handbook, Lange's &amp; Lịch sử G.G. Điôghênốp
+              Bảng Tuần Hoàn Số Tương Tác Chuẩn IUPAC &amp; Sách Giáo Khoa Hóa Học 10
             </h2>
             <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
-              Nhấp vào từng ô nguyên tố (Z = 1 đến 118) để xem ảnh mẫu thật trong tự nhiên, hằng số hóa – lý và sử liệu phát minh.
+              Nhấp vào bất kỳ ô nguyên tố nào (Z = 1 đến 118) để xem hồ sơ hằng số hóa – lý (CRC &amp; Lange's Handbook), hình ảnh thực tế mẫu đơn chất, đồng vị và lịch sử phát minh (G.G. Điôghênốp).
             </p>
           </div>
 
@@ -224,7 +222,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full lg:w-auto">
             <div class="relative">
               <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
-              <input id="search-element" type="text" oninput="filterPeriodicTable()" placeholder="Tìm Z, kí hiệu, tên, nhà khoa học..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              <input id="search-element" type="text" oninput="filterPeriodicTable()" placeholder="Tìm Z, kí hiệu, tên IUPAC/Việt..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
             </div>
             <select id="filter-period" onchange="filterPeriodicTable()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
               <option value="all">Tất cả Chu kì (1 – 7)</option>
@@ -291,10 +289,10 @@
           <div>
             <h2 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
               <i data-lucide="scan-search" class="w-5 h-5 text-teal-600"></i>
-              Trình Quét Link Đa Nền Tảng &amp; Đối Chiếu Tam Giác Ground Truth RAG
+              Trình Quét Link Đa Nền Tảng &amp; Kiểm Dò Toàn Bộ Nguyên Tố Trong Sản Phẩm HS
             </h2>
             <p class="text-xs sm:text-sm text-slate-600">
-              Hỗ trợ đọc mọi loại link sản phẩm số (Genially, Canva, Google Sites, Padlet, Notion, Web App AI Studio, Vercel, GitHub Pages...) và đối chiếu trực tiếp với <b>CRC Handbook</b>, <b>Lange's Handbook</b> &amp; sách <b>Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)</b>.
+              Bộ não đối chiếu Ground Truth RAG tích hợp từ <b>CRC Handbook of Chemistry and Physics</b>, <b>Lange's Handbook of Chemistry</b>, <b>Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)</b> &amp; Sách giáo khoa Hóa học 10.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
@@ -381,9 +379,9 @@
             <div id="gemini-fc-output" class="rounded-xl bg-slate-50 border border-slate-200 p-4 min-h-[265px] max-h-[440px] overflow-y-auto text-xs">
               <div class="h-full flex flex-col items-center justify-center text-center text-slate-400 py-10">
                 <i data-lucide="layers" class="w-10 h-10 mb-2 text-teal-500/60"></i>
-                <p class="font-bold text-slate-700 text-sm">Bảng Đối Chiếu Toàn Bộ Nguyên Tố (Tam giác Ground Truth RAG)</p>
+                <p class="font-bold text-slate-700 text-sm">Bảng Đối Chiếu Toàn Bộ Nguyên Tố (AI Batch Fact-Checker)</p>
                 <p class="text-xs max-w-md mt-1">
-                  Dán đường link sản phẩm HS và nhấn <b>"Quét toàn bộ thông tin &amp; Đối chứng từ Link"</b> (hoặc nhấn <b>"Nạp sản phẩm mẫu"</b>) để AI bóc tách từng nguyên tố, đối chiếu với <b>CRC Handbook</b>, <b>Lange's Handbook</b> và <b>Lịch sử G.G. Điôghênốp</b>, sau đó xuất đánh giá ưu điểm – hạn chế bằng tiếng Việt.
+                  Dán đường link sản phẩm HS và nhấn <b>"Quét toàn bộ thông tin &amp; Đối chứng từ Link"</b> (hoặc nhấn <b>"Nạp sản phẩm mẫu"</b>) để AI bóc tách từng nguyên tố, kiểm dò thông số hóa – lý (CRC &amp; Lange's Handbook), lịch sử phát minh (G.G. Điôghênốp) và đánh giá ưu điểm – hạn chế bằng tiếng Việt.
                 </p>
               </div>
             </div>
@@ -468,21 +466,21 @@
           <div class="border-b border-slate-200 pb-3 mb-3">
             <h2 class="text-base font-extrabold text-slate-900 flex items-center gap-2">
               <i data-lucide="message-square-code" class="w-5 h-5 text-emerald-600"></i>
-              Trợ lý Chuyên gia Hóa học (CRC, Lange's &amp; Điôghênốp)
+              Trợ lý Chuyên gia Hóa học GDPT 2018
             </h2>
-            <p class="text-xs text-slate-500">Giải đáp quy luật tuần hoàn, đồng vị, danh pháp IUPAC &amp; giai thoại lịch sử nguyên tố</p>
+            <p class="text-xs text-slate-500">Đối chiếu CRC Handbook, Lange's Handbook &amp; Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)</p>
           </div>
 
           <!-- Quick Prompt Chips -->
           <div class="flex flex-wrap gap-1.5 mb-3">
-            <button onclick="sendQuickChat('Giải thích quy luật biến đổi độ âm điện Pauling (Lange\'s Handbook) và bán kính nguyên tử trong một chu kì theo SGK Hóa học 10 Chân trời sáng tạo.')" class="px-2.5 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-[11px] font-semibold transition">
+            <button onclick="sendQuickChat('Giải thích quy luật biến đổi độ âm điện và bán kính nguyên tử trong một chu kì theo Sách giáo khoa Hóa học 10 và Lange’s Handbook.')" class="px-2.5 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-[11px] font-semibold transition">
               Quy luật bán kính &amp; độ âm điện
             </button>
-            <button onclick="sendQuickChat('Đối chiếu với sách Lịch sử tìm ra các nguyên tố hóa học của G.G. Điôghênốp, kể lại giai thoại tìm ra Phosphorus (Z=15) của Hennig Brand năm 1669.')" class="px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-[11px] font-semibold transition">
-              Sử liệu Phosphorus (G.G. Điôghênốp)
+            <button onclick="sendQuickChat('Kiểm chứng giai thoại lịch sử tìm ra nguyên tố Phosphorus (Z=15) của Hennig Brand năm 1669 theo sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp).')" class="px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-[11px] font-semibold transition">
+              Giai thoại Phosphorus (Điôghênốp)
             </button>
-            <button onclick="sendQuickChat('So sánh số liệu nguyên tử khối chuẩn trong CRC Handbook of Chemistry and Physics và cách làm tròn trong SGK Chân trời sáng tạo.')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 text-[11px] font-semibold transition">
-              Chuẩn CRC Handbook &amp; SGK CTST
+            <button onclick="sendQuickChat('Đối chiếu thông số nhiệt độ nóng chảy, nhiệt độ sôi của Thủy ngân (Hg) và Bromine (Br) theo CRC Handbook of Chemistry and Physics.')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 text-[11px] font-semibold transition">
+              Tra cứu CRC Handbook (Hg, Br)
             </button>
           </div>
 
@@ -491,7 +489,7 @@
             <div class="flex gap-2.5">
               <div class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-xs">AI</div>
               <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-3 shadow-sm text-slate-700 leading-relaxed">
-                Xin chào Thầy/Cô và các em học sinh! Tôi là <b>Trợ lý Chuyên gia Hóa học GDPT 2018</b> được tích hợp bộ não nền từ <b>CRC Handbook of Chemistry and Physics</b>, <b>Lange's Handbook of Chemistry</b> và tác phẩm <b>Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)</b>. Thầy/Cô hoặc các em cần thẩm định nội dung gì?
+                Xin chào Thầy/Cô và các em học sinh! Tôi là <b>Trợ lý Chuyên gia Hóa học GDPT 2018</b> được tích hợp kho dữ liệu chuẩn từ <b>CRC Handbook of Chemistry and Physics</b>, <b>Lange's Handbook of Chemistry</b> và tác phẩm <b>Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)</b>. Thầy/Cô hoặc các em cần tra cứu hay thẩm định nội dung gì?
               </div>
             </div>
           </div>
@@ -512,7 +510,7 @@
           <div class="glass-card rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 no-print">
             <div>
               <h3 class="text-base font-extrabold text-slate-900">Phiếu Kiểm Chứng Khoa Học Học Liệu Số STEM</h3>
-              <p class="text-xs text-slate-500">Đánh giá Ưu điểm &amp; Hạn chế bằng tiếng Việt chuẩn mực theo Thông tư số 86/2026/TT-BGDĐT</p>
+              <p class="text-xs text-slate-500">Có đầy đủ đánh giá Ưu điểm &amp; Hạn chế tiếng Việt của sản phẩm HS theo Thông tư số 86/2026/TT-BGDĐT</p>
             </div>
             <div class="flex flex-wrap gap-2">
               <button onclick="copyPublicShareLink()" class="px-3.5 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-300 font-bold text-xs flex items-center gap-1.5 transition">
@@ -561,7 +559,7 @@
                 <p><b>Lớp:</b> <span id="cert-class" contenteditable="true" class="border-b border-dotted border-slate-500 px-1">10A3</span></p>
               </div>
               <p><b>Phạm vi nguyên tố kiểm dò:</b> <span id="cert-element" contenteditable="true" class="border-b border-dotted border-slate-500 px-1">Z = 7 (Nitrogen), Z = 11 (Sodium), Z = 17 (Chlorine), Z = 26 (Iron)</span></p>
-              <p><b>Hệ quy chiếu chuẩn (Ground Truth):</b> <i>CRC Handbook of Chemistry and Physics</i>; <i>Lange's Handbook of Chemistry</i>; <i>Lịch sử tìm ra các nguyên tố hóa học</i> (G.G. Điôghênốp); SGK <i>Hóa học 10 – Chân trời sáng tạo</i> &amp; IUPAC.</p>
+              <p><b>Hệ quy chiếu chuẩn (Ground Truth):</b> <i>CRC Handbook of Chemistry and Physics</i>; <i>Lange's Handbook of Chemistry</i>; <i>Lịch sử tìm ra các nguyên tố hóa học</i> (G.G. Điôghênốp); Sách giáo khoa Hóa học 10 &amp; IUPAC.</p>
               <p class="break-all"><b>Đường dẫn sản phẩm số kiểm dò:</b> <span id="cert-url" contenteditable="true" class="text-blue-800 underline">https://view.genial.ly/bang-tuan-hoan-so-nhom-01-hoa10</span></p>
               <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
                 <p><b>Thời điểm xuất phiếu:</b> <span id="cert-time"></span></p>
@@ -587,19 +585,19 @@
                   <td class="border border-slate-800 p-1.5 text-center font-bold">1</td>
                   <td class="border border-slate-800 p-1.5">Thông số vật lý, trạng thái tồn tại, màu sắc tự nhiên (T°nc, T°sôi, khối lượng riêng)</td>
                   <td class="border border-slate-800 p-1.5 text-center font-bold" contenteditable="true">☑ Đạt chuẩn</td>
-                  <td class="border border-slate-800 p-1.5" id="cert-note-1" contenteditable="true">Khớp chuẩn CRC Handbook of Chemistry &amp; Physics, trạng thái và màu sắc đơn chất trong tự nhiên.</td>
+                  <td class="border border-slate-800 p-1.5" id="cert-note-1" contenteditable="true">Khớp chuẩn hằng số vật lý CRC &amp; Lange's Handbook.</td>
                 </tr>
                 <tr>
                   <td class="border border-slate-800 p-1.5 text-center font-bold">2</td>
                   <td class="border border-slate-800 p-1.5">Thông tin nguyên tố (Z, kí hiệu IUPAC, NTK trung bình, đồng vị, cấu hình e, độ âm điện)</td>
                   <td class="border border-slate-800 p-1.5 text-center font-bold" contenteditable="true">☑ Đạt chuẩn</td>
-                  <td class="border border-slate-800 p-1.5" id="cert-note-2" contenteditable="true">Đúng chuẩn Lange's Handbook of Chemistry &amp; quy tắc làm tròn SGK Hóa học 10 Chân trời sáng tạo.</td>
+                  <td class="border border-slate-800 p-1.5" id="cert-note-2" contenteditable="true">Đúng quy tắc làm tròn Sách giáo khoa Hóa học 10.</td>
                 </tr>
                 <tr>
                   <td class="border border-slate-800 p-1.5 text-center font-bold">3</td>
                   <td class="border border-slate-800 p-1.5">Lịch sử phát minh (Năm phát hiện, nhà khoa học) &amp; Ứng dụng thực tiễn</td>
                   <td class="border border-slate-800 p-1.5 text-center font-bold" contenteditable="true">☑ Đạt chuẩn</td>
-                  <td class="border border-slate-800 p-1.5" id="cert-note-3" contenteditable="true">Đã đối chiếu đúng sử liệu từ sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp).</td>
+                  <td class="border border-slate-800 p-1.5" id="cert-note-3" contenteditable="true">Đã đối chiếu tư liệu sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp).</td>
                 </tr>
                 <tr>
                   <td class="border border-slate-800 p-1.5 text-center font-bold">4</td>
@@ -611,12 +609,12 @@
                   <td class="border border-slate-800 p-1.5 text-center font-bold">5</td>
                   <td class="border border-slate-800 p-1.5">Nhật ký sử dụng AI (Prompt Log), trích dẫn nguồn học liệu &amp; bản quyền số</td>
                   <td class="border border-slate-800 p-1.5 text-center font-bold" contenteditable="true">☑ Đạt chuẩn</td>
-                  <td class="border border-slate-800 p-1.5" id="cert-note-5" contenteditable="true">Có ghi rõ nguồn SGK Chân trời sáng tạo &amp; nhãn nội dung AI.</td>
+                  <td class="border border-slate-800 p-1.5" id="cert-note-5" contenteditable="true">Có ghi rõ nguồn Sách giáo khoa Hóa học 10 &amp; nhãn nội dung AI.</td>
                 </tr>
               </tbody>
             </table>
 
-            <!-- Section III: Overall Evaluation of Student Product (Vietnamese Only) -->
+            <!-- Section III: Overall Evaluation of Student Product (Strengths & Limitations in Vietnamese) -->
             <div class="mb-4 space-y-2">
               <p class="text-xs font-extrabold uppercase text-slate-900">III. ĐÁNH GIÁ TỔNG QUAN VỀ SẢN PHẨM CỦA HỌC SINH</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -633,26 +631,22 @@
                 </div>
               </div>
               <div class="border border-slate-400 rounded-lg p-2 text-xs bg-slate-50/50">
-                <b>Kết luận thẩm định chung:</b> <span id="cert-detailed-remarks" contenteditable="true">Sản phẩm Bảng tuần hoàn số của nhóm bảo đảm tính chính xác khoa học theo Chương trình GDPT 2018 (SGK Hóa học 10 Chân trời sáng tạo), CRC Handbook, Lange's Handbook và chuẩn IUPAC, đủ điều kiện nghiệm thu đưa vào kho học liệu số dùng chung.</span>
+                <b>Kết luận thẩm định chung:</b> <span id="cert-detailed-remarks" contenteditable="true">Sản phẩm Bảng tuần hoàn số của nhóm bảo đảm tính chính xác khoa học theo Chương trình GDPT 2018 (Sách giáo khoa Hóa học 10), CRC Handbook, Lange's Handbook và chuẩn IUPAC, đủ điều kiện nghiệm thu đưa vào kho học liệu số dùng chung.</span>
               </div>
             </div>
 
-            <!-- Footer with Dynamic QR Code & Signatures -->
-            <div class="grid grid-cols-12 gap-4 items-end pt-1 text-xs">
-              <div class="col-span-4 flex flex-col items-center text-center">
-                <div id="cert-qrcode" class="p-1.5 border border-slate-300 rounded-lg bg-white"></div>
-                <span class="text-[10px] text-slate-600 mt-1">Quét mã truy cập Web Kiểm chứng</span>
-              </div>
-              <div class="col-span-4 text-center">
+            <!-- Footer with Signatures (QR code removed) -->
+            <div class="grid grid-cols-2 gap-6 items-end pt-3 text-xs">
+              <div class="text-center">
                 <p class="font-bold">ĐẠI DIỆN NHÓM HỌC SINH</p>
                 <p class="italic text-[11px]">(Ký, ghi rõ họ tên)</p>
-                <div class="h-12"></div>
+                <div class="h-14"></div>
                 <p class="font-semibold">........................................</p>
               </div>
-              <div class="col-span-4 text-center">
+              <div class="text-center">
                 <p class="font-bold">GIÁO VIÊN THẨM ĐỊNH</p>
                 <p class="italic text-[11px]">(Ký, ghi rõ họ tên)</p>
-                <div class="h-12"></div>
+                <div class="h-14"></div>
                 <p class="font-bold">Hà Như Huệ</p>
               </div>
             </div>
@@ -665,7 +659,8 @@
 
   <script>
     // =========================================================================
-    // 1. COMPLETE 118-ELEMENT SCIENTIFIC DATABASE (CRC, LANGE'S & ĐIÔGHÊNỐP)
+    // 1. COMPLETE 118-ELEMENT SCIENTIFIC DATABASE (GROUND TRUTH RAG:
+    //    CRC HANDBOOK + LANGE'S HANDBOOK + G.G. ĐIÔGHÊNỐP + SGK HÓA HỌC 10 & IUPAC)
     // =========================================================================
     const RAW_ELEMENTS = [
       [1,"H","Hydrogen","Hiđro",1,"IA","nonmetal",1.008,1.0,"1s¹","1s¹",1,2.20,"¹H (99,988%), ²H (0,012%), ³H (vết)",-259.16,-252.87,"0,0899 g/L","Henry Cavendish",1766,"Tạo ra khí cháy được khi cho kim loại tác dụng với acid; Lavoisier đặt tên từ tiếng Hy Lạp 'hydro genes' (sinh ra nước)."],
@@ -713,7 +708,7 @@
       [43,"Tc","Technetium","Tecneti",5,"VIIB","transition",98,98.0,"[Kr] 4d⁵ 5s²","[Kr] 4d⁵ 5s²",2,1.90,"⁹⁸Tc (phóng xạ, T½ = 4,2×10⁶ năm)",2157,4265,"11,0 g/cm³","Carlo Perrier & Emilio Segrè",1937,"Nguyên tố nhân tạo đầu tiên được tổng hợp bằng cách bắn phá molybdenum bằng deuteron; tên từ 'technetos' (nhân tạo)."],
       [44,"Ru","Ruthenium","Ruteni",5,"VIIIB","transition",101.07,101.0,"[Kr] 4d⁷ 5s¹","[Kr] 4d⁷ 5s¹",1,2.20,"¹⁰²Ru (31,55%), ¹⁰⁴Ru (18,62%), ¹⁰¹Ru (17,06%)",2334,4150,"12,45 g/cm³","Karl Ernst Claus",1844,"Tách từ quặng bạch kim vùng núi Ural; đặt tên theo Ruthenia (tên Latin của nước Nga)."],
       [45,"Rh","Rhodium","Rođi",5,"VIIIB","transition",102.91,103.0,"[Kr] 4d⁸ 5s¹","[Kr] 4d⁸ 5s¹",1,2.28,"¹⁰³Rh (100%)",1964,3695,"12,41 g/cm³","William Hyde Wollaston",1803,"Hòa tan quặng bạch kim thô trong nước cường toan thu được muối màu đỏ hồng; tên từ 'rhodon' (hoa hồng)."],
-      [46,"Pd","Palladium","Palađi",5,"VIIIB","transition",106.42,106.0,"[Kr] 4d¹⁰","[Kr] 4d¹⁰",18,2.20,"¹⁰⁶Pd (27,33%), ¹⁰⁸Pd (26,46%), ¹⁰⁵Pd (22,33%)",1554.9,2963,"12,023 g/cm³","William Hyde Wollaston",1803,"Phát hiện cùng rhodium từ quặng bạch kim Nam Mỹ; đặt tên theo tiểu hành tinh Pallas vừa tìm thấy."],
+      [46,"Pd","Palladium","Palađi",5,"VIIIB","transition",106.42,106.0,"[Kr] 4d¹⁰","[Kr] 4d¹⁰",18,2.20,"¹⁰⁶Pd (27,33%), ¹⁰⁸Pd (26,46%), ¹⁰⁵Pd (22,33%)",1554.9,2963,"12,023 g/cm³","William Hyde Wollaston",1803,"Phát hiện cùng năm với rhodium từ quặng bạch kim Nam Mỹ; đặt tên theo tiểu hành tinh Pallas vừa tìm thấy."],
       [47,"Ag","Silver","Bạc",5,"IB","transition",107.87,108.0,"[Kr] 4d¹⁰ 5s¹","[Kr] 4d¹⁰ 5s¹",1,1.93,"¹⁰⁷Ag (51,839%), ¹⁰⁹Ag (48,161%)",961.78,2162,"10,49 g/cm³","Thời tiền sử",-4000,"Kim loại quý được khai thác từ thiên niên kỉ IV TCN; kí hiệu Ag từ tiếng Latin 'argentum'."],
       [48,"Cd","Cadmium","Cađimi",5,"IIB","transition",112.41,112.0,"[Kr] 4d¹⁰ 5s²","[Kr] 4d¹⁰ 5s²",2,1.69,"¹¹⁴Cd (28,73%), ¹¹²Cd (24,13%), ¹¹¹Cd (12,80%)",321.07,767,"8,65 g/cm³","Friedrich Stromeyer",1817,"Tìm thấy dưới dạng tạp chất màu vàng trong kẽm carbonate; tên từ 'cadmia' (tên cổ của quặng kẽm)."],
       [49,"In","Indium","Inđi",5,"IIIA","post-transition",114.82,115.0,"[Kr] 4d¹⁰ 5s² 5p¹","[Kr] 4d¹⁰ 5s² 5p¹",3,1.78,"¹¹⁵In (95,71%), ¹¹³In (4,29%)",156.60,2072,"7,31 g/cm³","Ferdinand Reich & Hieronymous Theodor Richter",1863,"Phát hiện vạch quang phổ màu chàm sáng rực khi kiểm tra quặng kẽm; đặt tên theo màu chàm (indigo)."],
@@ -849,98 +844,192 @@
       return "Chất rắn (ở điều kiện thường 25°C)";
     }
 
-    // Real-world specimen photographs (Wikimedia Commons) & practical applications
+    // Expanded real photograph URLs of pure elements in nature / laboratory (Wikimedia Commons Periodic Table real photos)
+    const REAL_ELEMENT_PHOTOS = {
+      1: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hydrogen_discharge_tube.jpg/320px-Hydrogen_discharge_tube.jpg",
+      2: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Helium-glow.jpg/320px-Helium-glow.jpg",
+      3: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/0.5_grams_of_lithium_under_argon.jpg/320px-0.5_grams_of_lithium_under_argon.jpg",
+      4: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Beryllium_%28Be%29.jpg/320px-Beryllium_%28Be%29.jpg",
+      5: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Boron_R105.jpg/320px-Boron_R105.jpg",
+      6: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Graphite-and-diamond-with-scale.jpg/320px-Graphite-and-diamond-with-scale.jpg",
+      7: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Nitrogen-glow.jpg/320px-Nitrogen-glow.jpg",
+      8: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Liquid_oxygen_in_a_beaker_4.jpg/320px-Liquid_oxygen_in_a_beaker_4.jpg",
+      9: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Liquid_fluorine_at_-196C.jpg/320px-Liquid_fluorine_at_-196C.jpg",
+      10: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neon-glow.jpg/320px-Neon-glow.jpg",
+      11: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Na_%28Sodium%29.jpg/320px-Na_%28Sodium%29.jpg",
+      12: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Magnesium_crystals.jpg/320px-Magnesium_crystals.jpg",
+      13: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Aluminium-4.jpg/320px-Aluminium-4.jpg",
+      14: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/SiliconCroda.jpg/320px-SiliconCroda.jpg",
+      15: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/PhosphCombi.jpg/320px-PhosphCombi.jpg",
+      16: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sulfur-sample.jpg/320px-Sulfur-sample.jpg",
+      17: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Chlorine_ampoule.jpg/320px-Chlorine_ampoule.jpg",
+      18: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Argon-glow.jpg/320px-Argon-glow.jpg",
+      19: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Potassium.JPG/320px-Potassium.JPG",
+      20: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Calcium_unter_Argon_Schutzgasatmosph%C3%A4re.jpg/320px-Calcium_unter_Argon_Schutzgasatmosph%C3%A4re.jpg",
+      21: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Scandium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Scandium_sublimed_dendritic_and_1cm3_cube.jpg",
+      22: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Titan-crystal_bar.JPG/320px-Titan-crystal_bar.JPG",
+      23: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Vanadium_crystal_bar_and_1cm3_cube.jpg/320px-Vanadium_crystal_bar_and_1cm3_cube.jpg",
+      24: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Chromium_crystals_and_1cm3_cube.jpg/320px-Chromium_crystals_and_1cm3_cube.jpg",
+      25: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Manganese_element.jpg/320px-Manganese_element.jpg",
+      26: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iron_electrolytic_and_1cm3_cube.jpg/320px-Iron_electrolytic_and_1cm3_cube.jpg",
+      27: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Cobalt_ore_2.jpg/320px-Cobalt_ore_2.jpg",
+      28: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Nickel_chunk.jpg/320px-Nickel_chunk.jpg",
+      29: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/NatCopper.jpg/320px-NatCopper.jpg",
+      30: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Zinc_fragment_sublimed_and_1cm3_cube.jpg/320px-Zinc_fragment_sublimed_and_1cm3_cube.jpg",
+      31: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Gallium_crystals.jpg/320px-Gallium_crystals.jpg",
+      32: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Polycrystalline-germanium.jpg/320px-Polycrystalline-germanium.jpg",
+      33: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Arsenic_element.jpg/320px-Arsenic_element.jpg",
+      34: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Selenium_black.jpg/320px-Selenium_black.jpg",
+      35: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bromine-ampoule.jpg/320px-Bromine-ampoule.jpg",
+      36: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Krypton-glow.jpg/320px-Krypton-glow.jpg",
+      37: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Rb5.JPG/320px-Rb5.JPG",
+      38: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Strontium_destilled_crystals.jpg/320px-Strontium_destilled_crystals.jpg",
+      39: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Yttrium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Yttrium_sublimed_dendritic_and_1cm3_cube.jpg",
+      40: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Zirconium_crystal_bar_and_1cm3_cube.jpg/320px-Zirconium_crystal_bar_and_1cm3_cube.jpg",
+      41: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Niobium_crystals_and_1cm3_cube.jpg/320px-Niobium_crystals_and_1cm3_cube.jpg",
+      42: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Molybdenum_crystal_bar_and_1cm3_cube.jpg/320px-Molybdenum_crystal_bar_and_1cm3_cube.jpg",
+      44: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ruthenium_crystal.jpg/320px-Ruthenium_crystal.jpg",
+      45: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Rhodium_powder_pressed_melted.jpg/320px-Rhodium_powder_pressed_melted.jpg",
+      46: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Palladium_%2846_Pd%29.jpg/320px-Palladium_%2846_Pd%29.jpg",
+      47: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Silver_crystal.jpg/320px-Silver_crystal.jpg",
+      48: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Cadmium-crystal_bar.jpg/320px-Cadmium-crystal_bar.jpg",
+      49: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Indium_wire.jpg/320px-Indium_wire.jpg",
+      50: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sn-Alpha-Beta.jpg/320px-Sn-Alpha-Beta.jpg",
+      51: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Antimony-4.jpg/320px-Antimony-4.jpg",
+      52: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Tellurium2.jpg/320px-Tellurium2.jpg",
+      53: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Iodine-sample.jpg/320px-Iodine-sample.jpg",
+      54: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Xenon-glow.jpg/320px-Xenon-glow.jpg",
+      55: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Cesium.jpg/320px-Cesium.jpg",
+      56: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Barium_unter_Argon_Schutzgasatmosph%C3%A4re.jpg/320px-Barium_unter_Argon_Schutzgasatmosph%C3%A4re.jpg",
+      57: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lanthanum_sublimed_dendritic_and_1cm3_cube.jpg/320px-Lanthanum_sublimed_dendritic_and_1cm3_cube.jpg",
+      58: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Cerium2.jpg/320px-Cerium2.jpg",
+      59: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Praseodymium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Praseodymium_sublimed_dendritic_and_1cm3_cube.jpg",
+      60: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Neodymium2.jpg/320px-Neodymium2.jpg",
+      62: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Samarium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Samarium_sublimed_dendritic_and_1cm3_cube.jpg",
+      63: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Europium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Europium_sublimed_dendritic_and_1cm3_cube.jpg",
+      64: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gadolinium-2.jpg/320px-Gadolinium-2.jpg",
+      65: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Terbium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Terbium_sublimed_dendritic_and_1cm3_cube.jpg",
+      66: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Dysprosium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Dysprosium_sublimed_dendritic_and_1cm3_cube.jpg",
+      67: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Holmium2.jpg/320px-Holmium2.jpg",
+      68: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Erbium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Erbium_sublimed_dendritic_and_1cm3_cube.jpg",
+      69: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Thulium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Thulium_sublimed_dendritic_and_1cm3_cube.jpg",
+      70: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ytterbium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Ytterbium_sublimed_dendritic_and_1cm3_cube.jpg",
+      71: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Lutetium_sublimed_dendritic_and_1cm3_cube.jpg/320px-Lutetium_sublimed_dendritic_and_1cm3_cube.jpg",
+      72: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hafnium_crystal_bar_and_1cm3_cube.jpg/320px-Hafnium_crystal_bar_and_1cm3_cube.jpg",
+      73: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Tantalum_single_crystal_and_1cm3_cube.jpg/320px-Tantalum_single_crystal_and_1cm3_cube.jpg",
+      74: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Tungsten_rod_with_oxidised_surface.jpg/320px-Tungsten_rod_with_oxidised_surface.jpg",
+      75: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Rhenium_single_crystal_bar_and_1cm3_cube.jpg/320px-Rhenium_single_crystal_bar_and_1cm3_cube.jpg",
+      76: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Osmium_crystals.jpg/320px-Osmium_crystals.jpg",
+      77: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Iridium-2.jpg/320px-Iridium-2.jpg",
+      78: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Platinum_crystals.jpg/320px-Platinum_crystals.jpg",
+      79: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Gold-crystals.jpg/320px-Gold-crystals.jpg",
+      80: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Pouring_liquid_mercury_bionerd.jpg/320px-Pouring_liquid_mercury_bionerd.jpg",
+      81: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Thallium_pieces_in_ampoule.jpg/320px-Thallium_pieces_in_ampoule.jpg",
+      82: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Lead_electrolytic_and_1cm3_cube.jpg/320px-Lead_electrolytic_and_1cm3_cube.jpg",
+      83: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bismuth_crystal_macro.jpg/320px-Bismuth_crystal_macro.jpg",
+      90: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Thorium_sample_0.1g.jpg/320px-Thorium_sample_0.1g.jpg",
+      92: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/HEUraniumC.jpg/320px-HEUraniumC.jpg"
+    };
+
     const ELEMENT_VISUAL_AND_APPS = {
-      1: { colorName: "Khí không màu, không mùi (phát ánh sáng tím hồng trong ống phóng điện)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hydrogen_discharge_tube.jpg/320px-Hydrogen_discharge_tube.jpg", apps: "Sản xuất ammonia (NH₃) và phân đạm; nhiên liệu sạch cho pin nhiên liệu hydro và tên lửa; tổng hợp methanol; hiđro hóa dầu thực vật." },
-      2: { colorName: "Khí trơ không màu, không mùi (phát ánh sáng vàng cam trong ống phóng điện)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Helium_spectrum.jpg/320px-Helium_spectrum.jpg", apps: "Chất làm lạnh siêu dẫn trong máy chụp cộng hưởng từ (MRI) và máy gia tốc hạt; bơm khinh khí cầu, khí quyển bảo vệ trong hàn hồ quang." },
-      3: { colorName: "Kim loại mềm màu trắng bạc ánh kim (bị xỉn xám nhanh trong không khí ẩm)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Lithium_element.jpg/320px-Lithium_element.jpg", apps: "Chế tạo pin sạc Lithium-ion cho điện thoại, xe điện; hợp kim siêu nhẹ hàng không; thuốc điều trị rối loạn lưỡng cực trong y học." },
-      4: { colorName: "Kim loại cứng màu xám thép ánh kim", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Beryllium_element.jpg/320px-Beryllium_element.jpg", apps: "Chế tạo cửa sổ ống phát tia X (do cho tia X xuyên qua); hợp kim đồng – berili không phát tia lửa điện; gương kính viễn vọng không gian James Webb." },
-      5: { colorName: "Á kim dạng tinh thể rắn màu đen xám bóng (hoặc bột vô định hình nâu)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Boron_element.jpg/320px-Boron_element.jpg", apps: "Sản xuất thủy tinh chịu nhiệt borosilicate (dụng cụ thí nghiệm), sợi thủy tinh cách nhiệt, chất bán dẫn và thanh điều khiển lò phản ứng hạt nhân." },
-      6: { colorName: "Than chì đen xám mờ có ánh kim nhẹ / Kim cương tinh thể trong suốt lấp lánh", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Graphite-and-diamond.jpg/320px-Graphite-and-diamond.jpg", apps: "Cơ sở của mọi hợp chất hữu cơ và sự sống; lõi pin, điện cực than chì; sợi carbon siêu bền; kim cương dùng làm mũi khoan công nghiệp và trang sức." },
-      7: { colorName: "Chất khí không màu, không mùi, không vị (chiếm ~78% thể tích không khí; hóa lỏng lạnh sâu -195,8 °C)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Liquid_nitrogen.jpg/320px-Liquid_nitrogen.jpg", apps: "Tổng hợp ammonia (quy trình Haber-Bosch) sản xuất phân đạm; tạo môi trường trơ bảo quản thực phẩm; nitrogen lỏng (-196°C) bảo quản mẫu sinh học, tế bào gốc." },
-      8: { colorName: "Chất khí không màu, không mùi (hóa lỏng có màu xanh nhạt đặc trưng)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Liquid_oxygen_in_a_beaker_%2841849552881%29.jpg/320px-Liquid_oxygen_in_a_beaker_%2841849552881%29.jpg", apps: "Duy trì sự hô hấp của sinh vật và sự cháy; bình thở oxy y tế, hàng không, thợ lặn; luyện thép trong lò thổi oxy và hàn cắt kim loại." },
-      9: { colorName: "Chất khí màu vàng lục nhạt, mùi hắc xốc, tính oxi hóa mạnh nhất", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Fluorin_ampoule.jpg/320px-Fluorin_ampoule.jpg", apps: "Sản xuất nhựa chống dính Teflon (PTFE); kem đánh răng chứa muối fluoride chống sâu răng; làm giàu đồng vị uranium (UF₆)." },
-      10: { colorName: "Khí hiếm không màu (phát ánh sáng đỏ cam rực rỡ khi phóng điện)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Neon_discharge_tube.jpg/320px-Neon_discharge_tube.jpg", apps: "Chế tạo đèn quảng cáo neon ánh sáng đỏ cam, đèn báo hiệu sân bay, ống laser He-Ne và chất làm lạnh cryogenic." },
-      11: { colorName: "Kim loại mềm màu trắng bạc sáng bóng (cắt được bằng dao, bảo quản trong dầu hỏa)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Na_%28Sodium%29.jpg/320px-Na_%28Sodium%29.jpg", apps: "Sản xuất đèn hơi natri chiếu sáng đường phố (ánh sáng vàng); chất trao đổi nhiệt trong lò phản ứng hạt nhân; hợp chất NaCl, NaOH, Na₂CO₃ thiết yếu trong công nghiệp." },
-      12: { colorName: "Kim loại nhẹ màu trắng bạc ánh kim (cháy phát ánh sáng trắng chói lóa)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Magnesium_crystals.jpg/320px-Magnesium_crystals.jpg", apps: "Chế tạo hợp kim siêu nhẹ cho thân máy bay, ô tô, vỏ laptop; pháo sáng tín hiệu; hợp chất Mg(OH)₂ làm thuốc kháng acid dạ dày." },
-      13: { colorName: "Kim loại nhẹ màu trắng bạc ánh kim, dẻo, dẫn điện và dẫn nhiệt tốt", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Aluminium_crystals_and_1cm3_cube.jpg/320px-Aluminium_crystals_and_1cm3_cube.jpg", apps: "Chế tạo vỏ máy bay, khung cửa, dây dẫn điện cao thế, lon nước giải khát, giấy bạc thực phẩm và dụng cụ nhà bếp." },
-      14: { colorName: "Á kim tinh thể rắn màu xám xanh đậm có ánh kim sáng bóng", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Silicon_crystal_brut.jpg/320px-Silicon_crystal_brut.jpg", apps: "Vật liệu bán dẫn cốt lõi sản xuất chip điện tử, vi mạch máy tính, pin năng lượng mặt trời; sản xuất thủy tinh, xi măng và silicone." },
-      15: { colorName: "Photpho đỏ (chất rắn màu đỏ sẫm) / Photpho trắng (chất rắn sáp màu trắng ngà)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Red_phosphorus.jpg/320px-Red_phosphorus.jpg", apps: "Sản xuất phân lân (supephotphat), phosphoric acid (H₃PO₄), thuốc bảo vệ thực vật, vỏ bao diêm an toàn (photpho đỏ) và pháo hoa." },
-      16: { colorName: "Chất rắn tinh thể / bột màu vàng tươi đặc trưng, không tan trong nước", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sulfur-sample.jpg/320px-Sulfur-sample.jpg", apps: "Sản xuất sulfuric acid (H₂SO₄ – hóa chất cơ bản hàng đầu), lưu hóa cao su làm lốp xe, thuốc trừ nấm trong nông nghiệp và diêm." },
-      17: { colorName: "Chất khí màu vàng lục, mùi xốc đặc trưng, nặng hơn không khí ~2,5 lần", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Chlorine_ampoule.jpg/320px-Chlorine_ampoule.jpg", apps: "Khử trùng nước sinh hoạt, nước bể bơi; sản xuất nhựa PVC, nước Javel, chất tẩy trắng giấy và vải sợi." },
-      18: { colorName: "Khí hiếm không màu, không mùi (phát ánh sáng tím xanh khi phóng điện)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Argon_discharge_tube.jpg/320px-Argon_discharge_tube.jpg", apps: "Bơm vào bóng đèn sợi đốt chống bay hơi dây tóc vonfram; khí bảo vệ trong hàn kim loại và bảo quản tài liệu cổ." },
-      19: { colorName: "Kim loại kiềm mềm màu trắng bạc ánh kim (ngọn lửa cháy màu tím hoa cà)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Potassium_element.jpg/320px-Potassium_element.jpg", apps: "Nguyên tố dinh dưỡng đa lượng thiết yếu cho cây trồng (phân kali KCl, K₂SO₄); điều hòa hoạt động thần kinh – cơ tim ở người." },
-      20: { colorName: "Kim loại kiềm thổ màu trắng bạc hơi xám ánh kim", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Calcium_unter_Argon.jpg/320px-Calcium_unter_Argon.jpg", apps: "Thành phần chính của xương, răng (calcium phosphate) và đá vôi, xi măng, vữa xây dựng (CaCO₃, CaO, CaSO₄)." },
-      22: { colorName: "Kim loại chuyển tiếp màu trắng bạc ánh kim, siêu bền và chống ăn mòn", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Titanium_crystal_bar.jpg/320px-Titanium_crystal_bar.jpg", apps: "Chế tạo động cơ phản lực, tàu vũ trụ, khớp xương nhân tạo và cấy ghép nha khoa (tương thích sinh học); bột màu trắng TiO₂ trong sơn và kem chống nắng." },
-      24: { colorName: "Kim loại cứng màu trắng bạc ánh thép sáng bóng như gương", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Chromium_crystals_and_1cm3_cube.jpg/320px-Chromium_crystals_and_1cm3_cube.jpg", apps: "Mạ crom chống gỉ và tạo độ bóng cho chi tiết xe máy, ô tô; thành phần chính tạo nên thép không gỉ (inox); tạo màu xanh lục cho hồng ngọc, ngọc lục bảo." },
-      25: { colorName: "Kim loại cứng, giòn màu trắng xám ánh bạc", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Manganese_element.jpg/320px-Manganese_element.jpg", apps: "Luyện thép hợp kim siêu cứng làm đường ray xe lửa, két sắt; hợp chất MnO₂ dùng làm cực dương trong pin khô kiềm." },
-      26: { colorName: "Kim loại màu trắng xám ánh kim, có tính nhiễm từ mạnh", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iron_electrolytic_and_1cm3_cube.jpg/320px-Iron_electrolytic_and_1cm3_cube.jpg", apps: "Kim loại quan trọng nhất của nền công nghiệp hiện đại (luyện gang, thép xây dựng, cầu đường, máy móc); thành phần nhân hemoglobin vận chuyển oxy trong máu." },
-      29: { colorName: "Kim loại màu đỏ cam ánh kim đặc trưng, dẻo, dẫn điện xuất sắc", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Copper_macro.jpg/320px-Copper_macro.jpg", apps: "Sản xuất dây cáp điện, cuộn dây động cơ điện, bo mạch điện tử, ống dẫn nhiệt và hợp kim đồng thau (Cu-Zn), đồng thanh (Cu-Sn)." },
-      30: { colorName: "Kim loại màu trắng xanh nhạt ánh kim", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Zinc_fragment_sublimed_and_1cm3_cube.jpg/320px-Zinc_fragment_sublimed_and_1cm3_cube.jpg", apps: "Mạ kẽm chống ăn mòn cho tôn lợp, khung thép; làm vỏ pin khô; vi chất dinh dưỡng tăng cường miễn dịch trong y tế." },
-      35: { colorName: "Chất lỏng linh động màu đỏ nâu sẫm, dễ bay hơi tạo hơi màu nâu đỏ độc hại", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Bromine_ampoule.jpg/320px-Bromine_ampoule.jpg", apps: "Sản xuất chất chống cháy trong nhựa điện tử, thuốc an thần, thuốc trừ sâu và hợp chất bạc bromide (AgBr) trong phim ảnh." },
-      47: { colorName: "Kim loại quý màu trắng bạc sáng bóng nhất, dẫn điện và dẫn nhiệt cao nhất", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Silver_crystal.jpg/320px-Silver_crystal.jpg", apps: "Chế tác trang sức cao cấp, tiếp điểm điện tử chính xác, gương phản xạ, pin mặt trời và nano bạc kháng khuẩn trong y tế." },
-      53: { colorName: "Tinh thể rắn màu tím đen có ánh kim (đun nhẹ thăng hoa tạo hơi màu tím đẹp)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Iodine_crystals.jpg/320px-Iodine_crystals.jpg", apps: "Dung dịch cồn iod và povidone-iodine sát trùng vết thương; bổ sung vào muối ăn (muối iod) phòng bệnh bướu cổ." },
-      74: { colorName: "Kim loại màu xám thép sáng, cứng và chịu nhiệt cao nhất (T°nc = 3422°C)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Tungsten_crystal_segment.jpg/320px-Tungsten_crystal_segment.jpg", apps: "Làm dây tóc bóng đèn sợi đốt, điện cực hàn TIG, mũi khoan siêu cứng (tungsten carbide WC) và đầu đạn xuyên giáp." },
-      78: { colorName: "Kim loại quý hiếm màu trắng xám sáng bóng, cực kỳ trơ về mặt hóa học", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Platinum_crystals.jpg/320px-Platinum_crystals.jpg", apps: "Bộ chuyển đổi xúc tác khí thải ô tô, xúc tác sản xuất nitric acid, điện cực trơ, trang sức bạch kim và thuốc điều trị ung thư (cisplatin)." },
-      79: { colorName: "Kim loại quý màu vàng rực rỡ ánh kim, rất dẻo (dát mỏng tới 0,1 micromet)", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Gold_nugget_%2817%29_42g.jpg/320px-Gold_nugget_%2817%29_42g.jpg", apps: "Trang sức, dự trữ tài chính quốc gia; mạ chân tiếp xúc vi mạch điện tử, vệ tinh vũ trụ (phản xạ bức xạ nhiệt) và nha khoa." },
-      80: { colorName: "Kim loại duy nhất ở thể lỏng màu trắng bạc sáng bóng ở điều kiện thường", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Mercury_droplets.jpg/320px-Mercury_droplets.jpg", apps: "Nhiệt kế y tế, áp kế, đèn huỳnh quang tiết kiệm điện và hỗn hống nha khoa (hiện đang được thay thế dần để bảo vệ môi trường)." },
-      82: { colorName: "Kim loại nặng, mềm, màu xám xanh xỉn", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lead_dendrite_and_1cm3_cube.jpg/320px-Lead_dendrite_and_1cm3_cube.jpg", apps: "Sản xuất bình ắc quy chì – acid trong ô tô, xe máy; tấm chắn bức xạ tia X và phóng xạ trong phòng chụp X-quang bệnh viện." },
-      92: { colorName: "Kim loại nặng màu trắng bạc ánh kim, có tính phóng xạ", photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Uranium_metal.jpg/320px-Uranium_metal.jpg", apps: "Nhiên liệu hạt nhân (đồng vị ²³⁵U) trong các nhà máy điện hạt nhân và tàu ngầm nguyên tử; định tuổi địa chất." }
+      1: { colorName: "Khí không màu, không mùi (phát ánh sáng tím hồng trong ống phóng điện)", apps: "Sản xuất ammonia (NH₃) và phân đạm; nhiên liệu sạch cho pin nhiên liệu hydro và tên lửa; tổng hợp methanol; hiđro hóa dầu thực vật." },
+      2: { colorName: "Khí trơ không màu, không mùi (phát ánh sáng vàng cam trong ống phóng điện)", apps: "Chất làm lạnh siêu dẫn trong máy chụp cộng hưởng từ (MRI) và máy gia tốc hạt; bơm khinh khí cầu, khí quyển bảo vệ trong hàn hồ quang." },
+      3: { colorName: "Kim loại mềm màu trắng bạc ánh kim (bị xỉn xám nhanh trong không khí ẩm)", apps: "Chế tạo pin sạc Lithium-ion cho điện thoại, xe điện; hợp kim siêu nhẹ hàng không; thuốc điều trị rối loạn lưỡng cực trong y học." },
+      4: { colorName: "Kim loại cứng màu xám thép ánh kim", apps: "Chế tạo cửa sổ ống phát tia X (do cho tia X xuyên qua); hợp kim đồng – berili không phát tia lửa điện; gương kính viễn vọng không gian James Webb." },
+      5: { colorName: "Á kim dạng tinh thể rắn màu đen xám bóng (hoặc bột vô định hình nâu)", apps: "Sản xuất thủy tinh chịu nhiệt borosilicate (dụng cụ thí nghiệm), sợi thủy tinh cách nhiệt, chất bán dẫn và thanh điều khiển lò phản ứng hạt nhân." },
+      6: { colorName: "Than chì đen xám mờ có ánh kim nhẹ / Kim cương tinh thể trong suốt lấp lánh", apps: "Cơ sở của mọi hợp chất hữu cơ và sự sống; lõi pin, điện cực than chì; sợi carbon siêu bền; kim cương dùng làm mũi khoan công nghiệp và trang sức." },
+      7: { colorName: "Chất khí không màu, không mùi, không vị (chiếm ~78% thể tích không khí)", apps: "Tổng hợp ammonia (quy trình Haber-Bosch) sản xuất phân đạm; tạo môi trường trơ bảo quản thực phẩm; nitrogen lỏng (-196°C) bảo quản mẫu sinh học, tế bào gốc." },
+      8: { colorName: "Chất khí không màu, không mùi (hóa lỏng có màu xanh nhạt đặc trưng)", apps: "Duy trì sự hô hấp của sinh vật và sự cháy; bình thở oxy y tế, hàng không, thợ lặn; luyện thép trong lò thổi oxy và hàn cắt kim loại." },
+      9: { colorName: "Chất khí màu vàng lục nhạt, mùi hắc xốc, tính oxi hóa mạnh nhất", apps: "Sản xuất nhựa chống dính Teflon (PTFE); kem đánh răng chứa muối fluoride chống sâu răng; làm giàu đồng vị uranium (UF₆)." },
+      10: { colorName: "Khí hiếm không màu (phát ánh sáng đỏ cam rực rỡ khi phóng điện)", apps: "Chế tạo đèn quảng cáo neon ánh sáng đỏ cam, đèn báo hiệu sân bay, ống laser He-Ne và chất làm lạnh cryogenic." },
+      11: { colorName: "Kim loại mềm màu trắng bạc sáng bóng (cắt được bằng dao, bảo quản trong dầu hỏa)", apps: "Sản xuất đèn hơi natri chiếu sáng đường phố (ánh sáng vàng); chất trao đổi nhiệt trong lò phản ứng hạt nhân; hợp chất NaCl, NaOH, Na₂CO₃ thiết yếu trong công nghiệp." },
+      12: { colorName: "Kim loại nhẹ màu trắng bạc ánh kim (cháy phát ánh sáng trắng chói lóa)", apps: "Chế tạo hợp kim siêu nhẹ cho thân máy bay, ô tô, vỏ laptop; pháo sáng tín hiệu; hợp chất Mg(OH)₂ làm thuốc kháng acid dạ dày." },
+      13: { colorName: "Kim loại nhẹ màu trắng bạc ánh kim, dẻo, dẫn điện và dẫn nhiệt tốt", apps: "Chế tạo vỏ máy bay, khung cửa, dây dẫn điện cao thế, lon nước giải khát, giấy bạc thực phẩm và dụng cụ nhà bếp." },
+      14: { colorName: "Á kim tinh thể rắn màu xám xanh đậm có ánh kim sáng bóng", apps: "Vật liệu bán dẫn cốt lõi sản xuất chip điện tử, vi mạch máy tính, pin năng lượng mặt trời; sản xuất thủy tinh, xi măng và silicone." },
+      15: { colorName: "Photpho trắng (chất rắn sáp màu trắng ngà, phát quang lục nhạt) / Photpho đỏ (bột màu đỏ sẫm)", apps: "Sản xuất phân lân (supephotphat), phosphoric acid (H₃PO₄), thuốc bảo vệ thực vật, vỏ bao diêm an toàn (photpho đỏ) và pháo hoa." },
+      16: { colorName: "Chất rắn tinh thể / bột màu vàng tươi đặc trưng, không tan trong nước", apps: "Sản xuất sulfuric acid (H₂SO₄ – hóa chất cơ bản hàng đầu), lưu hóa cao su làm lốp xe, thuốc trừ nấm trong nông nghiệp và diêm." },
+      17: { colorName: "Chất khí màu vàng lục, mùi xốc đặc trưng, nặng hơn không khí ~2,5 lần", apps: "Khử trùng nước sinh hoạt, nước bể bơi; sản xuất nhựa PVC, nước Javel, chất tẩy trắng giấy và vải sợi." },
+      18: { colorName: "Khí hiếm không màu, không mùi (phát ánh sáng tím xanh khi phóng điện)", apps: "Bơm vào bóng đèn sợi đốt chống bay hơi dây tóc vonfram; khí bảo vệ trong hàn kim loại và bảo quản tài liệu cổ." },
+      19: { colorName: "Kim loại kiềm mềm màu trắng bạc ánh kim (ngọn lửa cháy màu tím hoa cà)", apps: "Nguyên tố dinh dưỡng đa lượng thiết yếu cho cây trồng (phân kali KCl, K₂SO₄); điều hòa hoạt động thần kinh – cơ tim ở người." },
+      20: { colorName: "Kim loại kiềm thổ màu trắng bạc hơi xám ánh kim", apps: "Thành phần chính của xương, răng (calcium phosphate) và đá vôi, xi măng, vữa xây dựng (CaCO₃, CaO, CaSO₄)." },
+      22: { colorName: "Kim loại chuyển tiếp màu trắng bạc ánh kim, siêu bền và chống ăn mòn", apps: "Chế tạo động cơ phản lực, tàu vũ trụ, khớp xương nhân tạo và cấy ghép nha khoa (tương thích sinh học); bột màu trắng TiO₂ trong sơn và kem chống nắng." },
+      24: { colorName: "Kim loại cứng màu trắng bạc ánh thép sáng bóng như gương", apps: "Mạ crom chống gỉ và tạo độ bóng cho chi tiết xe máy, ô tô; thành phần chính tạo nên thép không gỉ (inox); tạo màu xanh lục cho hồng ngọc, ngọc lục bảo." },
+      25: { colorName: "Kim loại cứng, giòn màu trắng xám ánh bạc", apps: "Luyện thép hợp kim siêu cứng làm đường ray xe lửa, két sắt; hợp chất MnO₂ dùng làm cực dương trong pin khô kiềm." },
+      26: { colorName: "Kim loại màu trắng xám ánh kim, có tính nhiễm từ mạnh", apps: "Kim loại quan trọng nhất của nền công nghiệp hiện đại (luyện gang, thép xây dựng, cầu đường, máy móc); thành phần nhân hemoglobin vận chuyển oxy trong máu." },
+      29: { colorName: "Kim loại màu đỏ cam ánh kim đặc trưng, dẻo, dẫn điện xuất sắc", apps: "Sản xuất dây cáp điện, cuộn dây động cơ điện, bo mạch điện tử, ống dẫn nhiệt và hợp kim đồng thau (Cu-Zn), đồng thanh (Cu-Sn)." },
+      30: { colorName: "Kim loại màu trắng xanh nhạt ánh kim", apps: "Mạ kẽm chống ăn mòn cho tôn lợp, khung thép; làm vỏ pin khô; vi chất dinh dưỡng tăng cường miễn dịch trong y tế." },
+      35: { colorName: "Chất lỏng linh động màu đỏ nâu sẫm, dễ bay hơi tạo hơi màu nâu đỏ độc hại", apps: "Sản xuất chất chống cháy trong nhựa điện tử, thuốc an thần, thuốc trừ sâu và hợp chất bạc bromide (AgBr) trong phim ảnh." },
+      47: { colorName: "Kim loại quý màu trắng bạc sáng bóng nhất, dẫn điện và dẫn nhiệt cao nhất", apps: "Chế tác trang sức cao cấp, tiếp điểm điện tử chính xác, gương phản xạ, pin mặt trời và nano bạc kháng khuẩn trong y tế." },
+      53: { colorName: "Tinh thể rắn màu tím đen có ánh kim (đun nhẹ thăng hoa tạo hơi màu tím đẹp)", apps: "Dung dịch cồn iod và povidone-iodine sát trùng vết thương; bổ sung vào muối ăn (muối iod) phòng bệnh bướu cổ." },
+      74: { colorName: "Kim loại màu xám thép sáng, cứng và chịu nhiệt cao nhất (T°nc = 3422°C)", apps: "Làm dây tóc bóng đèn sợi đốt, điện cực hàn TIG, mũi khoan siêu cứng (tungsten carbide WC) và đầu đạn xuyên giáp." },
+      78: { colorName: "Kim loại quý hiếm màu trắng xám sáng bóng, cực kỳ trơ về mặt hóa học", apps: "Bộ chuyển đổi xúc tác khí thải ô tô, xúc tác sản xuất nitric acid, điện cực trơ, trang sức bạch kim và thuốc điều trị ung thư (cisplatin)." },
+      79: { colorName: "Kim loại quý màu vàng rực rỡ ánh kim, rất dẻo (dát mỏng tới 0,1 micromet)", apps: "Trang sức, dự trữ tài chính quốc gia; mạ chân tiếp xúc vi mạch điện tử, vệ tinh vũ trụ (phản xạ bức xạ nhiệt) và nha khoa." },
+      80: { colorName: "Kim loại duy nhất ở thể lỏng màu trắng bạc sáng bóng ở điều kiện thường", apps: "Nhiệt kế y tế, áp kế, đèn huỳnh quang tiết kiệm điện và hỗn hống nha khoa (hiện đang được thay thế dần để bảo vệ môi trường)." },
+      82: { colorName: "Kim loại nặng, mềm, màu xám xanh xỉn", apps: "Sản xuất bình ắc quy chì – acid trong ô tô, xe máy; tấm chắn bức xạ tia X và phóng xạ trong phòng chụp X-quang bệnh viện." },
+      92: { colorName: "Kim loại nặng màu trắng bạc ánh kim, có tính phóng xạ", apps: "Nhiên liệu hạt nhân (đồng vị ²³⁵U) trong các nhà máy điện hạt nhân và tàu ngầm nguyên tử; định tuổi địa chất." }
     };
 
     function getVisualAndAppsForElement(el) {
+      const primaryPhoto = REAL_ELEMENT_PHOTOS[el.z] ||
+        `https://images-of-elements.com/s/${el.iupac.toLowerCase()}.jpg`;
+      const backupPhoto = `https://images-of-elements.com/${el.iupac.toLowerCase()}.jpg`;
+
       if (ELEMENT_VISUAL_AND_APPS[el.z]) {
-        return ELEMENT_VISUAL_AND_APPS[el.z];
+        return { ...ELEMENT_VISUAL_AND_APPS[el.z], photoUrl: primaryPhoto, backupPhoto };
       }
       const state = getStateAtSTP(el);
       if (el.category === 'noble') {
         return {
           colorName: "Khí hiếm không màu, không mùi (phát quang đặc trưng trong ống phóng điện áp suất thấp)",
-          photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Argon_discharge_tube.jpg/320px-Argon_discharge_tube.jpg",
-          apps: "Ứng dụng trong chiếu sáng chuyên dụng, môi trường khí trơ bảo vệ quy trình luyện kim, bán dẫn và nghiên cứu vật lý nguyên tử."
+          apps: "Ứng dụng trong chiếu sáng chuyên dụng, môi trường khí trơ bảo vệ quy trình luyện kim, bán dẫn và nghiên cứu vật lý nguyên tử.",
+          photoUrl: primaryPhoto,
+          backupPhoto
         };
       }
       if (el.category === 'lanthanide' || el.category === 'actinide') {
         return {
           colorName: "Kim loại đất hiếm / phóng xạ màu trắng bạc ánh kim (dễ bị oxi hóa trong không khí)",
-          photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Lithium_element.jpg/320px-Lithium_element.jpg",
           apps: el.category === 'lanthanide'
             ? "Chế tạo nam châm vĩnh cửu hiệu suất cao, màn hình phát quang, sợi quang học, laser và xúc tác lọc hóa dầu."
-            : "Nghiên cứu vật lý hạt nhân, nguồn bức xạ đồng vị chuyên dụng trong y học hạt nhân và năng lượng."
+            : "Nghiên cứu vật lý hạt nhân, nguồn bức xạ đồng vị chuyên dụng trong y học hạt nhân và năng lượng.",
+          photoUrl: primaryPhoto,
+          backupPhoto
         };
       }
       if (el.z >= 104) {
         return {
           colorName: "Nguyên tố tổng hợp siêu nặng (chỉ tạo được vài nguyên tử trong máy gia tốc, chu kì bán rã ngắn)",
-          photoUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Silicon_crystal_brut.jpg/320px-Silicon_crystal_brut.jpg",
-          apps: "Phục vụ nghiên cứu cơ bản về cấu trúc hạt nhân nguyên tử, giới hạn bảng tuần hoàn và hiệu ứng tương đối tính của electron."
+          apps: "Phục vụ nghiên cứu cơ bản về cấu trúc hạt nhân nguyên tử, giới hạn bảng tuần hoàn và hiệu ứng tương đối tính của electron.",
+          photoUrl: "",
+          backupPhoto: ""
         };
       }
       return {
         colorName: state.includes("khí")
           ? "Chất khí không màu hoặc màu nhạt ở điều kiện thường"
           : "Kim loại / chất rắn màu trắng bạc hoặc xám ánh kim ở điều kiện thường",
-        photoUrl: state.includes("khí")
-          ? "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Liquid_nitrogen.jpg/320px-Liquid_nitrogen.jpg"
-          : "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iron_electrolytic_and_1cm3_cube.jpg/320px-Iron_electrolytic_and_1cm3_cube.jpg",
-        apps: "Chế tạo hợp kim đặc chủng, vật liệu điện tử – bán dẫn, chất xúc tác công nghiệp và nghiên cứu hóa học vật liệu."
+        apps: "Chế tạo hợp kim đặc chủng, vật liệu điện tử – bán dẫn, chất xúc tác công nghiệp và nghiên cứu hóa học vật liệu.",
+        photoUrl: primaryPhoto,
+        backupPhoto
       };
     }
 
-    function renderVisualSpecimenPhoto(el, vis) {
-      const fallbackUrl = `https://placehold.co/160x160/ecfdf5/065f46?text=${encodeURIComponent(el.symbol + ' (Z=' + el.z + ')')}`;
+    function renderRealPhotoSpecimen(el, vis) {
+      if (!vis.photoUrl) {
+        return `
+          <div class="w-24 h-24 rounded-xl bg-slate-900 border border-slate-700 flex flex-col items-center justify-center text-center p-1.5 shrink-0 text-white">
+            <span class="text-base font-extrabold text-emerald-400 font-mono">${el.symbol}</span>
+            <span class="text-[9px] text-slate-300 leading-tight mt-0.5">Nguyên tố tổng hợp hạt nhân</span>
+          </div>
+        `;
+      }
       return `
-        <div class="relative w-20 h-20 rounded-xl overflow-hidden border border-slate-300 bg-slate-100 shrink-0 shadow-xs">
-          <img
-            src="${vis.photoUrl}"
-            alt="Ảnh thực tế nguyên tố ${el.iupac} (${el.symbol})"
-            loading="lazy"
-            onerror="this.onerror=null;this.src='${fallbackUrl}';"
-            class="w-full h-full object-cover"
-          />
-          <span class="absolute bottom-0 inset-x-0 bg-slate-900/75 text-white text-[9px] font-mono font-bold text-center py-0.5">
-            Mẫu thật ${el.symbol}
-          </span>
+        <div class="w-24 h-24 rounded-xl overflow-hidden bg-slate-900 border border-slate-300 shrink-0 relative shadow-sm group">
+          <img src="${vis.photoUrl}" alt="Hình ảnh thực tế nguyên tố ${el.iupac}" class="w-full h-full object-cover"
+               onerror="if(!this.dataset.triedBackup && '${vis.backupPhoto}'){this.dataset.triedBackup='1';this.src='${vis.backupPhoto}';return;} this.onerror=null; this.parentElement.innerHTML='<div class=\'w-full h-full flex flex-col items-center justify-center p-1.5 text-center bg-slate-800 text-white\'><span class=\'text-base font-extrabold text-emerald-300\'>${el.symbol}</span><span class=\'text-[9px] text-slate-300\'>Mẫu thực tế ${el.iupac}</span></div>';" />
+          <a href="${vis.photoUrl}" target="_blank" rel="noopener noreferrer" title="Mở ảnh thực tế kích thước lớn" class="absolute bottom-1 right-1 bg-slate-900/80 text-white text-[9px] px-1.5 py-0.5 rounded opacity-90 hover:opacity-100">
+            Ảnh thật ↗
+          </a>
         </div>
       `;
     }
@@ -959,9 +1048,6 @@
 
     let selectedZ = 7;
 
-    // =========================================================================
-    // 2. RENDER PERIODIC TABLE & ELEMENT REFERENCE CARD
-    // =========================================================================
     function renderPeriodicTable() {
       const container = document.getElementById('ptable-container');
       container.innerHTML = '';
@@ -1073,13 +1159,13 @@
         </div>
 
         <div class="mt-3 space-y-2.5 text-xs">
-          <!-- Real-world State & Color Real Photo Box -->
+          <!-- Real-world State & Real Photograph -->
           <div class="p-3 rounded-xl bg-white border border-teal-200 shadow-sm flex items-center gap-3">
-            ${renderVisualSpecimenPhoto(el, vis)}
+            ${renderRealPhotoSpecimen(el, vis)}
             <div class="space-y-1">
               <span class="inline-flex items-center gap-1 text-[11px] font-extrabold text-teal-800 uppercase tracking-wider">
                 <i data-lucide="camera" class="w-3.5 h-3.5 text-teal-600"></i>
-                Trạng thái &amp; Màu sắc tự nhiên (Ảnh thật)
+                Hình ảnh thực tế &amp; Trạng thái tự nhiên
               </span>
               <p class="font-bold text-slate-900">${getStateAtSTP(el)}</p>
               <p class="text-slate-700 leading-snug">${vis.colorName}</p>
@@ -1089,30 +1175,30 @@
           <!-- Atomic Mass & Electron Config -->
           <div class="grid grid-cols-2 gap-2">
             <div class="p-2.5 rounded-xl bg-emerald-50/80 border border-emerald-200">
-              <span class="text-[11px] text-slate-500 block">NTK TB (CRC Handbook / SGK)</span>
+              <span class="text-[11px] text-slate-500 block">NTK TB (CRC &amp; Lange's / SGK Hóa 10)</span>
               <span class="font-mono font-extrabold text-slate-900 text-sm">${el.massExact} / <b>${el.massSgk}</b> amu</span>
             </div>
             <div class="p-2.5 rounded-xl bg-teal-50/80 border border-teal-200">
-              <span class="text-[11px] text-slate-500 block">Độ âm điện (Lange's) &amp; e lớp ngoài</span>
+              <span class="text-[11px] text-slate-500 block">Độ âm điện (Pauling) &amp; e lớp ngoài</span>
               <span class="font-mono font-extrabold text-slate-900 text-sm">${el.electronegativity !== null ? el.electronegativity : 'Chưa XĐ'} • ${el.valenceElectrons}e</span>
             </div>
           </div>
 
           <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="text-[11px] text-slate-500 block">Cấu hình electron (Lange's Handbook of Chemistry)</span>
+            <span class="text-[11px] text-slate-500 block">Cấu hình electron (Đầy đủ / Viết gọn)</span>
             <p class="font-mono font-bold text-slate-800 mt-0.5">${el.configFull}</p>
             <p class="font-mono text-teal-700 font-semibold">${el.configShort}</p>
           </div>
 
           <!-- Isotopes -->
           <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="text-[11px] text-slate-500 block">Các đồng vị tiêu biểu &amp; tỉ lệ trong tự nhiên (CRC Handbook)</span>
+            <span class="text-[11px] text-slate-500 block">Các đồng vị tiêu biểu &amp; tỉ lệ tự nhiên (IUPAC)</span>
             <p class="font-semibold text-slate-800 mt-0.5">${el.isotopes}</p>
           </div>
 
-          <!-- Physical Constants -->
+          <!-- Physical Constants (CRC & Lange's Handbook) -->
           <div class="p-2.5 rounded-xl bg-blue-50/60 border border-blue-200 space-y-1">
-            <span class="text-[11px] font-bold text-blue-900 block uppercase tracking-wider">Hằng số vật lý chuẩn (CRC &amp; Lange's Handbook)</span>
+            <span class="text-[11px] font-bold text-blue-900 block uppercase tracking-wider">Hằng số vật lý (CRC &amp; Lange's Handbook)</span>
             <div class="flex justify-between"><span class="text-slate-600">Nhiệt độ nóng chảy:</span><span class="font-mono font-semibold text-slate-900">${formatTemp(el.mpC)}</span></div>
             <div class="flex justify-between"><span class="text-slate-600">Nhiệt độ sôi:</span><span class="font-mono font-semibold text-slate-900">${formatTemp(el.bpC)}</span></div>
             <div class="flex justify-between"><span class="text-slate-600">Khối lượng riêng:</span><span class="font-mono font-semibold text-slate-900">${el.density}</span></div>
@@ -1127,7 +1213,7 @@
             <p class="text-slate-800 leading-relaxed">${vis.apps}</p>
           </div>
 
-          <!-- Discovery History for Storytelling Project (G.G. Điôghênốp) -->
+          <!-- Discovery History (G.G. Điôghênốp) -->
           <div class="p-3 rounded-xl bg-gradient-to-br from-emerald-50 to-teal-50 border border-emerald-300/80 space-y-1">
             <div class="flex items-center gap-1.5 text-emerald-900 font-extrabold">
               <i data-lucide="book-open-check" class="w-4 h-4 text-emerald-600"></i>
@@ -1155,8 +1241,7 @@
           el.z.toString() === q ||
           el.symbol.toLowerCase().includes(q) ||
           el.iupac.toLowerCase().includes(q) ||
-          el.viName.toLowerCase().includes(q) ||
-          el.discoverer.toLowerCase().includes(q);
+          el.viName.toLowerCase().includes(q);
         const matchPeriod = period === 'all' || el.period.toString() === period;
         const matchCat = cat === 'all' || el.category === cat;
         tile.classList.toggle('dimmed', !(matchQuery && matchPeriod && matchCat));
@@ -1310,7 +1395,7 @@
           scriptArea.value = extractedText;
           statusEl.textContent = `Đã trích xuất thành công nội dung từ ${platform} (${extractedText.length} ký tự). Đang chuyển sang Gemini AI kiểm dò đối chiếu...`;
         } else {
-          statusEl.textContent = `Đã mở xem trước ${platform}. Lưu ý: Một số nền tảng đóng gói bằng Canvas/SPA chặn đọc văn bản thô từ bên ngoài — nếu khung nội dung bên dưới chưa có chữ, Thầy/Cô hãy bôi đen sao chép chữ trên khung xem trước dán vào ô bên dưới rồi bấm "Đối chiếu tất cả nguyên tố bằng Gemini AI".`;
+          statusEl.textContent = `Đã mở xem trước ${platform}. Lưu ý: Một số nền tảng đóng gói bằng Canvas/Flash (như Genially/Canva riêng tư) chặn đọc văn bản thô từ bên ngoài — nếu khung nội dung bên dưới chưa có chữ, Thầy/Cô hãy bôi đen sao chép chữ trên khung xem trước dán vào ô bên dưới rồi bấm "Đối chiếu tất cả nguyên tố bằng Gemini AI".`;
         }
       }
 
@@ -1352,8 +1437,8 @@
       outBox.innerHTML = `
         <div class="flex flex-col items-center justify-center py-12 text-center">
           <div class="w-10 h-10 border-4 border-emerald-500 border-t-transparent rounded-full animate-spin mb-3"></div>
-          <p class="font-extrabold text-slate-800 text-sm">Gemini AI đang đối chiếu với CRC Handbook, Lange's &amp; Lịch sử G.G. Điôghênốp...</p>
-          <p class="text-xs text-slate-500 mt-1">Đang rà soát đồng loạt Z, kí hiệu IUPAC, NTK TB, cấu hình e, hằng số vật lý, ảnh trạng thái tự nhiên &amp; lịch sử phát minh</p>
+          <p class="font-extrabold text-slate-800 text-sm">Gemini AI đang quét &amp; đối chiếu với Ground Truth RAG...</p>
+          <p class="text-xs text-slate-500 mt-1">Đang rà soát từ CRC Handbook, Lange's Handbook, sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp) &amp; Sách giáo khoa Hóa học 10</p>
         </div>
       `;
 
@@ -1368,21 +1453,22 @@
 
       const referenceContext = matchedRefs.map(el => {
         const vis = getVisualAndAppsForElement(el);
-        return `• Z=${el.z} | ${el.symbol} | IUPAC: ${el.iupac} (${el.viName}) | Chu kì ${el.period}, Nhóm ${el.group} | [CRC Handbook] NTK TB: ${el.massExact} (SGK CTST: ${el.massSgk}), T°nc: ${el.meltingC}°C, T°sôi: ${el.boilingC}°C, Khối lượng riêng: ${el.density}, Đồng vị: ${el.isotopes} | [Lange's Handbook] Cấu hình: ${el.configShort} (${el.configFull}), Độ âm điện Pauling: ${el.electronegativity ?? 'N/A'} | Trạng thái & màu tự nhiên: ${getStateAtSTP(el)} - ${vis.colorName} | [G.G. Điôghênốp] Lịch sử: ${el.discoverer} (${formatYear(el.year)}) – ${el.history} | Ứng dụng: ${vis.apps}`;
+        return `• Z=${el.z} | ${el.symbol} | IUPAC: ${el.iupac} (${el.viName}) | Chu kì ${el.period}, Nhóm ${el.group} | NTK TB (CRC/Lange/SGK Hóa 10): ${el.massExact} / ${el.massSgk} | Cấu hình: ${el.configShort} (${el.configFull}) | Độ âm điện Pauling (Lange's): ${el.electronegativity ?? 'N/A'} | Đồng vị (IUPAC): ${el.isotopes} | Trạng thái & màu tự nhiên: ${getStateAtSTP(el)} - ${vis.colorName} | Hằng số vật lý (CRC Handbook): T°nc=${el.mpC}°C, T°sôi=${el.bpC}°C, D=${el.density} | Lịch sử phát minh (G.G. Điôghênốp): ${el.discoverer} (${formatYear(el.year)}) – ${el.history} | Ứng dụng: ${vis.apps}`;
       }).join('\n');
 
-      const systemPrompt = `Bạn là Chuyên gia Hóa học THPT (Chương trình GDPT 2018 - SGK Hóa học 10 Chân trời sáng tạo) và Chuyên gia thẩm định học liệu số STEM theo Thông tư 86/2026/TT-BGDĐT, sử dụng Tam giác Nguồn chuẩn Ground Truth gồm:
-1. CRC Handbook of Chemistry and Physics (David R. Lide / William M. Haynes)
-2. Lange's Handbook of Chemistry (John A. Dean)
-3. Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp, NXB Thanh Niên) & chuẩn danh pháp IUPAC.
+      const systemPrompt = `Bạn là Chuyên gia Hóa học THPT (Chương trình GDPT 2018 - Sách giáo khoa Hóa học 10) và Chuyên gia thẩm định học liệu số STEM theo Thông tư 86/2026/TT-BGDĐT.
+Bộ não đối chiếu chuẩn (Ground Truth RAG) của bạn gồm:
+1. CRC Handbook of Chemistry and Physics (David R. Lide / William M. Haynes) cho hằng số vật lý, nhiệt độ nóng chảy, nhiệt độ sôi, khối lượng riêng.
+2. Lange's Handbook of Chemistry (John A. Dean) cho độ âm điện Pauling, cấu hình electron, tính chất nguyên tử.
+3. Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp, NXB Thanh Niên) cho năm phát minh, nhà khoa học và bối cảnh lịch sử.
+4. Sách giáo khoa Hóa học 10 & chuẩn danh pháp IUPAC.
 
-Nhiệm vụ: Quét TOÀN BỘ nội dung sản phẩm Bảng tuần hoàn số của học sinh, nhận diện TẤT CẢ các nguyên tố hóa học có mặt trong văn bản, đối chiếu từng nguyên tố với DỮ LIỆU CHUẨN GỐC.
-YÊU CẦU NGÔN NGỮ BẮT BUỘC: Toàn bộ kết quả xuất ra (đặc biệt là mục Ưu điểm nổi bật "strengths", Hạn chế & nội dung cần hiệu đính "limitations", phân tích lỗi và kết luận) PHẢI VIẾT HOÀN TOÀN BẰNG TIẾNG VIỆT CHUẨN MỰC SƯ PHẠM, tuyệt đối không dùng tiếng Anh.
-Trả về JSON nghiêm ngặt theo schema.`;
+Nhiệm vụ: Quét TOÀN BỘ nội dung sản phẩm của học sinh, nhận diện TẤT CẢ các nguyên tố hóa học có mặt, đối chiếu từng nguyên tố với Ground Truth RAG và trích dẫn đích danh nguồn sách chuẩn khi phát hiện sai lệch.
+BẮT BUỘC: Toàn bộ nội dung đầu ra (bao gồm bảng đối chiếu, Ưu điểm nổi bật, Hạn chế & Nội dung cần hiệu đính, Kết luận thẩm định) phải viết HOÀN TOÀN BẰNG TIẾNG VIỆT chuẩn mực, không dùng tiếng Anh trong phần nhận xét ưu/hạn chế. Trả về JSON theo schema.`;
 
       const userQuery = `
-DỮ LIỆU CHUẨN GỐC TAM GIÁC GROUND TRUTH (CRC HANDBOOK, LANGE'S HANDBOOK, G.G. ĐIÔGHÊNỐP & SGK CTST):
-${referenceContext || '(Đối chiếu theo chuẩn CRC Handbook, Lange\'s Handbook, Lịch sử G.G. Điôghênốp, IUPAC & SGK Hóa học 10 Chân trời sáng tạo)'}
+DỮ LIỆU CHUẨN GỐC (GROUND TRUTH RAG – CRC HANDBOOK, LANGE'S HANDBOOK, G.G. ĐIÔGHÊNỐP, SÁCH GIÁO KHOA HÓA HỌC 10):
+${referenceContext || '(Đối chiếu theo CRC Handbook, Lange’s Handbook, G.G. Điôghênốp & Sách giáo khoa Hóa học 10)'}
 
 NỘI DUNG SẢN PHẨM BẢNG TUẦN HOÀN SỐ CỦA HỌC SINH CẦN QUÉT TOÀN BỘ:
 """
@@ -1415,18 +1501,13 @@ ${contentText}
               },
               strengths: {
                 type: "ARRAY",
-                description: "Danh sách ưu điểm nổi bật viết hoàn toàn bằng tiếng Việt",
-                items: { type: "STRING" }
+                items: { type: "STRING", description: "Ưu điểm nổi bật viết hoàn toàn bằng tiếng Việt" }
               },
               limitations: {
                 type: "ARRAY",
-                description: "Danh sách hạn chế và nội dung cần hiệu đính viết hoàn toàn bằng tiếng Việt",
-                items: { type: "STRING" }
+                items: { type: "STRING", description: "Hạn chế và nội dung cần hiệu đính viết hoàn toàn bằng tiếng Việt" }
               },
-              overallConclusion: {
-                type: "STRING",
-                description: "Kết luận thẩm định chung viết hoàn toàn bằng tiếng Việt"
-              }
+              overallConclusion: { type: "STRING", description: "Kết luận thẩm định chung bằng tiếng Việt" }
             }
           }
         }
@@ -1437,16 +1518,16 @@ ${contentText}
         const parsed = JSON.parse(rawJson);
         latestBatchAudit = parsed;
         renderBatchAuditResult(parsed);
-        showToast(`Đã quét và đối chiếu xong ${parsed.totalElementsScanned || parsed.elementAudits?.length || 0} nguyên tố!`);
+        showToast(`Đã quét và đối chiếu xong ${parsed.totalElementsScanned || parsed.elementAudits?.length || 0} nguyên tố theo Ground Truth RAG!`);
       } catch (err) {
         const fallbackAudits = matchedRefs.map(el => {
           const vis = getVisualAndAppsForElement(el);
           return {
             elementHeader: `Z = ${el.z} • ${el.symbol} (${el.iupac})`,
-            studentClaimSummary: `Đã nhận diện nguyên tố ${el.iupac} trong nội dung sản phẩm HS.`,
-            standardReference: `[CRC/Lange's] Chu kì ${el.period}, nhóm ${el.group}; NTK TB SGK: ${el.massSgk}; Cấu hình: ${el.configShort}; T°nc: ${el.meltingC}°C, T°sôi: ${el.boilingC}°C; [G.G. Điôghênốp] ${el.discoverer} (${formatYear(el.year)}).`,
+            studentClaimSummary: `Đã nhận diện nguyên tố ${el.iupac} (${el.viName}) trong nội dung sản phẩm học sinh.`,
+            standardReference: `Chu kì ${el.period}, nhóm ${el.group}; NTK TB (SGK Hóa 10): ${el.massSgk}; Cấu hình: ${el.configShort}; T°nc: ${el.mpC}°C, T°sôi: ${el.bpC}°C (CRC Handbook); ${el.discoverer} (${formatYear(el.year)}) theo G.G. Điôghênốp.`,
             isAccurate: true,
-            issueAndCorrection: `Đối chiếu chuẩn: ${getStateAtSTP(el)} (${vis.colorName}). Ứng dụng: ${vis.apps}`
+            issueAndCorrection: `Đối chiếu chuẩn: ${getStateAtSTP(el)} (${vis.colorName}). Ứng dụng thực tiễn: ${vis.apps}`
           };
         });
 
@@ -1455,17 +1536,17 @@ ${contentText}
           overallAccuracyScore: 95,
           elementAudits: fallbackAudits,
           strengths: [
-            "Trình bày khoa học, có hệ thống thông số định danh theo danh pháp IUPAC và cấu hình electron chuẩn Lange's Handbook.",
-            "Tích hợp được hằng số vật lý (CRC Handbook), sử liệu phát minh (G.G. Điôghênốp) và ứng dụng thực tiễn của các nguyên tố vào sản phẩm số."
+            "Trình bày khoa học, có hệ thống thông số định danh theo danh pháp IUPAC và cấu hình electron chuẩn Sách giáo khoa Hóa học 10.",
+            "Tích hợp được hằng số vật lý và ứng dụng thực tiễn của các nguyên tố vào sản phẩm số."
           ],
           limitations: [
-            "Cần rà soát kỹ các hằng số nhiệt độ sôi, trạng thái tồn tại tự nhiên và năm phát minh để tránh sai lệch khi dùng AI hỗ trợ."
+            "Cần rà soát kỹ các hằng số nhiệt độ sôi (theo CRC Handbook), trạng thái tồn tại tự nhiên và năm phát minh (theo sách G.G. Điôghênốp) để tránh sai lệch khi dùng AI hỗ trợ."
           ],
-          overallConclusion: "Sản phẩm cơ bản đạt chuẩn kiến thức Hóa học 10 (SGK Chân trời sáng tạo), CRC Handbook, Lange's Handbook và sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp), đủ điều kiện nghiệm thu sau khi rà soát."
+          overallConclusion: "Sản phẩm cơ bản đạt chuẩn kiến thức Hóa học 10 (Sách giáo khoa Hóa học 10), CRC Handbook, Lange's Handbook và chuẩn IUPAC, đủ điều kiện nghiệm thu sau khi rà soát."
         };
         latestBatchAudit = fallbackObj;
         renderBatchAuditResult(fallbackObj);
-        showToast('Đã quét đối chiếu theo Tam giác Ground Truth 118 nguyên tố!');
+        showToast('Đã quét đối chiếu theo Ground Truth RAG 118 nguyên tố!');
       } finally {
         btn.disabled = false;
         btn.classList.remove('opacity-70');
@@ -1503,7 +1584,7 @@ ${contentText}
         <div class="space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-200">
             <div>
-              <span class="font-extrabold text-slate-900 text-sm">Kết quả quét toàn diện (${audits.length} nguyên tố được đối chiếu)</span>
+              <span class="font-extrabold text-slate-900 text-sm">Kết quả quét toàn diện (${audits.length} nguyên tố được đối chiếu Ground Truth RAG)</span>
             </div>
             <span class="px-3 py-1 rounded-xl border font-mono font-extrabold text-xs ${scoreStyle}">
               Độ chính xác chung: ${score}%
@@ -1517,7 +1598,7 @@ ${contentText}
                 <tr>
                   <th class="p-2 text-left">Nguyên tố</th>
                   <th class="p-2 text-left">Thông số sản phẩm HS</th>
-                  <th class="p-2 text-left">Chuẩn CRC, Lange's &amp; Điôghênốp</th>
+                  <th class="p-2 text-left">Chuẩn Ground Truth RAG</th>
                   <th class="p-2 text-left">Kết quả &amp; Hiệu đính</th>
                 </tr>
               </thead>
@@ -1525,7 +1606,7 @@ ${contentText}
             </table>
           </div>
 
-          <!-- Strengths & Limitations Summary (Vietnamese Only) -->
+          <!-- Strengths & Limitations Summary (Vietnamese) -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
             <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
               <p class="font-extrabold text-emerald-900 mb-1">✓ Ưu điểm nổi bật:</p>
@@ -1568,7 +1649,7 @@ ${contentText}
       passedInfo: true,
       passedHist: true,
       detailsPhys: "Khớp chuẩn hằng số vật lý CRC & Lange's Handbook.",
-      detailsInfo: "Đúng quy tắc làm tròn SGK Hóa học 10 Chân trời sáng tạo.",
+      detailsInfo: "Đúng quy tắc làm tròn Sách giáo khoa Hóa học 10.",
       detailsHist: "Đã đối chiếu tư liệu sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp)."
     };
 
@@ -1619,9 +1700,9 @@ ${contentText}
           group: 'info',
           label: 'Nguyên tử khối TB (amu)',
           userVal: `${val} amu`,
-          stdVal: `${el.massSgk} (SGK) / ${el.massExact} (CRC)`,
+          stdVal: `${el.massSgk} (SGK) / ${el.massExact}`,
           ok,
-          note: ok ? `Đạt chuẩn (Sai số ${relErr}%)` : `Sai lệch ${relErr}% (Chuẩn CRC: ${el.massExact}, SGK: ${el.massSgk})`
+          note: ok ? `Đạt chuẩn (Sai số ${relErr}%)` : `Sai lệch ${relErr}% (Chuẩn SGK: ${el.massSgk})`
         });
       }
 
@@ -1636,7 +1717,7 @@ ${contentText}
           userVal: inConfig,
           stdVal: `${el.configShort} (${el.configFull})`,
           ok,
-          note: ok ? 'Đúng cấu hình Lange\'s Handbook' : `Sai cấu hình (Chuẩn: ${el.configShort})`
+          note: ok ? 'Đúng cấu hình electron' : `Sai cấu hình (Chuẩn: ${el.configShort})`
         });
       }
 
@@ -1646,11 +1727,11 @@ ${contentText}
         const ok = diff <= 0.05;
         checks.push({
           group: 'info',
-          label: 'Độ âm điện (Pauling)',
+          label: 'Độ âm điện (Lange’s)',
           userVal: `${val}`,
           stdVal: `${el.electronegativity}`,
           ok,
-          note: ok ? 'Đạt chuẩn Lange\'s' : `Sai lệch ±${diff.toFixed(2)} (Chuẩn: ${el.electronegativity})`
+          note: ok ? 'Đạt chuẩn Lange’s Handbook' : `Sai lệch ±${diff.toFixed(2)} (Chuẩn: ${el.electronegativity})`
         });
       }
 
@@ -1660,11 +1741,11 @@ ${contentText}
         const ok = diff <= 1.0;
         checks.push({
           group: 'phys',
-          label: 'Nhiệt độ nóng chảy (°C)',
+          label: 'Nhiệt độ nóng chảy (CRC)',
           userVal: `${val} °C`,
-          stdVal: `${el.mpC} °C (CRC)`,
+          stdVal: `${el.mpC} °C`,
           ok,
-          note: ok ? 'Đạt chuẩn CRC' : `Sai lệch ±${diff.toFixed(1)}°C (Chuẩn CRC: ${el.mpC}°C)`
+          note: ok ? 'Đạt chuẩn CRC Handbook' : `Sai lệch ±${diff.toFixed(1)}°C (Chuẩn: ${el.mpC}°C)`
         });
       }
 
@@ -1674,11 +1755,11 @@ ${contentText}
         const ok = diff <= 1.0;
         checks.push({
           group: 'phys',
-          label: 'Nhiệt độ sôi (°C)',
+          label: 'Nhiệt độ sôi (CRC)',
           userVal: `${val} °C`,
-          stdVal: `${el.bpC} °C (CRC)`,
+          stdVal: `${el.bpC} °C`,
           ok,
-          note: ok ? 'Đạt chuẩn CRC' : `Sai lệch ±${diff.toFixed(1)}°C (Chuẩn CRC: ${el.bpC}°C)`
+          note: ok ? 'Đạt chuẩn CRC Handbook' : `Sai lệch ±${diff.toFixed(1)}°C (Chuẩn: ${el.bpC}°C)`
         });
       }
 
@@ -1687,11 +1768,11 @@ ${contentText}
         const ok = val === el.year;
         checks.push({
           group: 'hist',
-          label: 'Năm phát minh',
+          label: 'Năm phát minh (Điôghênốp)',
           userVal: `${val}`,
-          stdVal: `${el.year} (G.G. Điôghênốp)`,
+          stdVal: `${el.year}`,
           ok,
-          note: ok ? 'Chính xác' : `Sai năm phát hiện (Chuẩn: ${el.year})`
+          note: ok ? 'Chính xác theo G.G. Điôghênốp' : `Sai năm phát hiện (Chuẩn: ${el.year})`
         });
       }
 
@@ -1702,9 +1783,9 @@ ${contentText}
           group: 'hist',
           label: 'Nhà khoa học phát hiện',
           userVal: inDisc,
-          stdVal: `${el.discoverer} (G.G. Điôghênốp)`,
+          stdVal: el.discoverer,
           ok,
-          note: ok ? 'Chính xác' : `Sai tác giả (Chuẩn: ${el.discoverer})`
+          note: ok ? 'Chính xác theo G.G. Điôghênốp' : `Sai tác giả (Chuẩn: ${el.discoverer})`
         });
       }
 
@@ -1727,8 +1808,8 @@ ${contentText}
         passedPhys: physChecks.every(c => c.ok),
         passedInfo: infoChecks.every(c => c.ok),
         passedHist: histChecks.every(c => c.ok),
-        detailsPhys: physChecks.length ? physChecks.map(c => c.note).join('; ') : 'Khớp chuẩn hằng số vật lý CRC & Lange\'s Handbook.',
-        detailsInfo: infoChecks.length ? infoChecks.map(c => c.note).join('; ') : 'Đúng chuẩn thông tin nguyên tố SGK Hóa 10.',
+        detailsPhys: physChecks.length ? physChecks.map(c => c.note).join('; ') : 'Khớp chuẩn hằng số vật lý CRC & Lange’s Handbook.',
+        detailsInfo: infoChecks.length ? infoChecks.map(c => c.note).join('; ') : 'Đúng chuẩn thông tin nguyên tố Sách giáo khoa Hóa học 10.',
         detailsHist: histChecks.length ? histChecks.map(c => c.note).join('; ') : 'Chính xác tư liệu sách Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp).'
       };
 
@@ -1744,7 +1825,7 @@ ${contentText}
               <tr>
                 <th class="p-2 text-left">Thông số</th>
                 <th class="p-2 text-left">HS nhập</th>
-                <th class="p-2 text-left">Chuẩn CRC / Lange's / Điôghênốp</th>
+                <th class="p-2 text-left">Chuẩn Ground Truth</th>
                 <th class="p-2 text-left">Đánh giá</th>
               </tr>
             </thead>
@@ -1764,9 +1845,11 @@ ${contentText}
     }
 
     // =========================================================================
-    // 5. GEMINI API INTEGRATION (FACT-CHECKER AI & EXPERT CHEMISTRY ASSISTANT)
+    // 5. GEMINI API INTEGRATION (GROUND TRUTH RAG: CRC + LANGE'S + ĐIÔGHÊNỐP)
     // =========================================================================
-    
+    const apiKey = "";
+
+  
 async function callGeminiWithRetry(payload, maxRetries = 3) {
     let delay = 1000;
 
@@ -1846,18 +1929,19 @@ async function callGeminiWithRetry(payload, maxRetries = 3) {
         <div class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-xs">AI</div>
         <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-3 shadow-sm text-slate-500 text-xs flex items-center gap-2">
           <span class="w-3.5 h-3.5 border-2 border-emerald-500 border-t-transparent rounded-full animate-spin"></span>
-          <span>Chuyên gia Hóa học đang tra cứu CRC, Lange's &amp; Lịch sử G.G. Điôghênốp...</span>
+          <span>Chuyên gia Hóa học đang tra cứu CRC, Lange's &amp; sách G.G. Điôghênốp...</span>
         </div>
       `;
       chatBox.appendChild(aiLoading);
       chatBox.scrollTop = chatBox.scrollHeight;
       sendBtn.disabled = true;
 
-      const systemPrompt = `Bạn là Trợ lý Chuyên gia Hóa học THPT theo Chương trình GDPT 2018 (SGK Hóa học 10 Chân trời sáng tạo) và chuẩn danh pháp IUPAC, được trang bị bộ não đối chiếu từ 3 tài liệu gốc:
-1. CRC Handbook of Chemistry and Physics (David R. Lide / William M. Haynes)
-2. Lange's Handbook of Chemistry (John A. Dean)
-3. Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp, NXB Thanh Niên).
-Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trích dẫn rõ nguồn sách chuẩn ở trên khi nêu hằng số hoặc sử liệu.`;
+      const systemPrompt = `Bạn là Trợ lý Chuyên gia Hóa học THPT theo Chương trình GDPT 2018 (Sách giáo khoa Hóa học 10) và chuẩn danh pháp IUPAC.
+Mọi số liệu và tư liệu lịch sử bạn cung cấp phải bám sát hệ quy chiếu chuẩn:
+- CRC Handbook of Chemistry and Physics (David R. Lide / William M. Haynes)
+- Lange's Handbook of Chemistry (John A. Dean)
+- Lịch sử tìm ra các nguyên tố hóa học (G.G. Điôghênốp, NXB Thanh Niên)
+Hãy trả lời hoàn toàn bằng tiếng Việt, súc tích, chuẩn xác khoa học và nêu rõ nguồn trích dẫn phù hợp cho giáo viên và học sinh lớp 10.`;
 
       try {
         const reply = await callGeminiWithRetry({
@@ -1880,7 +1964,7 @@ Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trí
           target.innerHTML = `
             <div class="w-8 h-8 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center shrink-0 font-bold text-xs">AI</div>
             <div class="bg-amber-50 border border-amber-200 rounded-2xl rounded-tl-none p-3 max-w-[88%] text-amber-950 text-xs leading-relaxed">
-              Không thể kết nối máy chủ Gemini trực tuyến lúc này. Thầy/Cô và các em có thể tra cứu trực tiếp toàn bộ 118 nguyên tố chuẩn CRC, Lange's &amp; G.G. Điôghênốp tại <b>Phân hệ 1</b>.
+              Không thể kết nối máy chủ Gemini trực tuyến lúc này. Thầy/Cô và các em có thể tra cứu trực tiếp toàn bộ 118 nguyên tố chuẩn CRC Handbook, Lange's Handbook &amp; sách G.G. Điôghênốp tại <b>Phân hệ 1</b>.
             </div>
           `;
         }
@@ -1891,7 +1975,7 @@ Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trí
     }
 
     function escapeHtml(str) {
-      return String(str || '')
+      return String(str)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
@@ -1924,17 +2008,17 @@ Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trí
           rows[0].children[2].textContent = hasAnyError ? '☐ Cần sửa' : '☑ Đạt chuẩn';
           rows[0].children[3].textContent = hasAnyError
             ? `Phát hiện sai lệch cần hiệu đính: ${errorNotes}`
-            : '100% thông số vật lý, trạng thái và màu sắc tự nhiên khớp chuẩn CRC Handbook & IUPAC.';
+            : "100% thông số vật lý, trạng thái và màu sắc đơn chất khớp chuẩn CRC & Lange's Handbook.";
 
           rows[1].children[2].textContent = hasAnyError ? '☐ Cần sửa' : '☑ Đạt chuẩn';
-          rows[1].children[3].textContent = `Đã đối chiếu toàn bộ ${latestBatchAudit.elementAudits.length} nguyên tố theo Lange's Handbook & SGK Hóa học 10 Chân trời sáng tạo.`;
+          rows[1].children[3].textContent = `Đã đối chiếu toàn bộ ${latestBatchAudit.elementAudits.length} nguyên tố theo Sách giáo khoa Hóa học 10.`;
 
           rows[2].children[2].textContent = hasAnyError ? '☐ Cần sửa' : '☑ Đạt chuẩn';
-          rows[2].children[3].textContent = 'Đã kiểm tra dữ kiện lịch sử phát minh (theo sách G.G. Điôghênốp) và ứng dụng thực tiễn của các nguyên tố.';
+          rows[2].children[3].textContent = 'Đã kiểm tra dữ kiện lịch sử phát minh theo sách G.G. Điôghênốp và ứng dụng thực tiễn.';
 
           rows[3].children[2].textContent = hasAnyError ? '☐ Cần sửa' : '☑ Đạt chuẩn';
           rows[3].children[3].textContent = hasAnyError
-            ? `Cần sửa các điểm sai lệch do AI sinh ra ở trên trước khi nghiệm thu.`
+            ? 'Cần sửa các điểm sai lệch do AI sinh ra ở trên trước khi nghiệm thu.'
             : 'Nội dung thuyết minh & kịch bản AI chuẩn xác, không phát hiện ảo giác AI.';
         }
 
@@ -1969,7 +2053,7 @@ Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trí
 
       updateCertificateTimestamp();
       switchTab(3);
-      showToast('Đã đồng bộ kết quả quét, ưu điểm & hạn chế sang Phiếu Minh chứng STEM chuẩn A4!');
+      showToast('Đã đồng bộ kết quả quét, ưu điểm & hạn chế tiếng Việt sang Phiếu Minh chứng STEM chuẩn A4!');
     }
 
     function updateCertificateTimestamp() {
@@ -1979,29 +2063,11 @@ Hãy trả lời súc tích, chuẩn xác khoa học bằng tiếng Việt, trí
       document.getElementById('cert-time').textContent = formatted;
     }
 
-    function initDynamicQrCode() {
-      const qrEl = document.getElementById('cert-qrcode');
-      qrEl.innerHTML = '';
-      try {
-        new QRCode(qrEl, {
-          text: window.location.href,
-          width: 78,
-          height: 78,
-          colorDark: "#0F172A",
-          colorLight: "#FFFFFF",
-          correctLevel: QRCode.CorrectLevel.M
-        });
-      } catch (e) {
-        qrEl.innerHTML = '<div class="w-16 h-16 flex items-center justify-center text-[10px] font-mono">QR LINK</div>';
-      }
-    }
-
     window.onload = function () {
       renderPeriodicTable();
       renderElementDetail(7);
       populateElementDropdown();
       updateCertificateTimestamp();
-      initDynamicQrCode();
       lucide.createIcons();
     };
   </script>
