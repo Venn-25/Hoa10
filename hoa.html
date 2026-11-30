@@ -1766,32 +1766,49 @@ ${contentText}
     // =========================================================================
     // 5. GEMINI API INTEGRATION (FACT-CHECKER AI & EXPERT CHEMISTRY ASSISTANT)
     // =========================================================================
-    const apiKey = "";
+    
+async function callGeminiWithRetry(payload, maxRetries = 3) {
+    let delay = 1000;
 
-    async function callGeminiWithRetry(payload, maxRetries = 3) {
-      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
-      let delay = 1000;
-      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    for (let attempt = 0; attempt <= maxRetries; attempt++) {
         try {
-          const response = await fetch(apiUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-          }
-          const result = await response.json();
-          const text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (!text) throw new Error('Empty response');
-          return text;
+            const response = await fetch("/api/gemini", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload)
+            });
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    result.error || `HTTP ${response.status}`
+                );
+            }
+
+            const text =
+                result?.candidates?.[0]?.content?.parts?.[0]?.text;
+
+            if (!text) {
+                throw new Error("Gemini trả về dữ liệu rỗng");
+            }
+
+            return text;
+
         } catch (err) {
-          if (attempt === maxRetries) throw err;
-          await new Promise(res => setTimeout(res, delay));
-          delay *= 2;
+            if (attempt === maxRetries) throw err;
+
+            await new Promise(resolve =>
+                setTimeout(resolve, delay)
+            );
+
+            delay *= 2;
         }
-      }
     }
+}
+
 
     // =========================================================================
     // 6. MODULE 3: EXPERT CHEMISTRY CHAT & A4 CERTIFICATE SYNC
