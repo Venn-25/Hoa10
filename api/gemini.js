@@ -6,7 +6,12 @@ export default async function handler(req, res) {
         });
     }
 
-    const apiKey = process.env.GEMINI_API_KEY;
+  const apiKey = process.env.GEMINI_API_KEY;
+
+console.log("GEMINI_API_KEY status:", {
+    exists: !!apiKey,
+    length: apiKey?.length || 0
+});
 
     if (!apiKey) {
         return res.status(500).json({
